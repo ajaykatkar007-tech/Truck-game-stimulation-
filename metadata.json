@@ -1,0 +1,6 @@
+{
+  "name": "India Truck Sim",
+  "description": "Indian highway truck driving and cargo transport simulator featuring the Mumbai-Pune Expressway, dynamic seasons, dhabas, traffic AI, and fleet career mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
